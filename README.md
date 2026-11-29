@@ -40,6 +40,9 @@
 <div align="left">
 <ol>
 <!-- ACTIVITY:START -->
+<li>⚠️ <b>Today</b>: Opened issue <a href="https://github.com/FreddyMSchubert/MMUCraft/issues/440">MMUCraft#440</a>: <i>“ender chest should not be in the claims category o…”</i></li>
+<li>💬 <b>Today</b>: Commented on issue <a href="https://github.com/FreddyMSchubert/MMUCraft/issues/432#issuecomment-7255328647">MMUCraft#432</a>: <i>“Still a tad broken, speed stays high after fully s…”</i></li>
+<li>💬 <b>Today</b>: Commented on issue <a href="https://github.com/FreddyMSchubert/MMUCraft/issues/434#issuecomment-7255322533">MMUCraft#434</a>: <i>“Cool just needs textures now”</i></li>
 <li>✅ <b>Yesterday</b>: Closed issue <a href="https://github.com/FreddyMSchubert/MMUCraft/issues/437">MMUCraft#437</a>: <i>“christmas wreath – with increasing amounts of cand…”</i></li>
 <li>💬 <b>Yesterday</b>: Commented on issue <a href="https://github.com/FreddyMSchubert/MMUCraft/issues/437#issuecomment-7242801672">MMUCraft#437</a>: <i>“nvm, already enough to do not worth it”</i></li>
 <li>✅ <b>Yesterday</b>: Closed issue <a href="https://github.com/FreddyMSchubert/MMUCraft/issues/366">MMUCraft#366</a>: <i>“wings charm – 1 level, takes elytra and 1000 dablo…”</i></li>
@@ -49,9 +52,6 @@
 <li>💬 <b>2 days ago</b>: Commented on issue <a href="https://github.com/FreddyMSchubert/MMUCraft/issues/242#issuecomment-7218025055">MMUCraft#242</a>: <i>“Oh and this should probably have a knowledge book …”</i></li>
 <li>✅ <b>3 days ago</b>: Closed issue <a href="https://github.com/FreddyMSchubert/MMUCraft/issues/243">MMUCraft#243</a>: <i>“Gifting service – Which we can reuse for christmas…”</i></li>
 <li>💬 <b>3 days ago</b>: Commented on issue <a href="https://github.com/FreddyMSchubert/MMUCraft/issues/243#issuecomment-7204398176">MMUCraft#243</a>: <i>“i think its finally done, really neat”</i></li>
-<li>⚠️ <b>3 days ago</b>: Opened issue <a href="https://github.com/FreddyMSchubert/MMUCraft/issues/439">MMUCraft#439</a>: <i>“Pym Discs – 2 items you either throw or right clic…”</i></li>
-<li>💬 <b>3 days ago</b>: Commented on issue <a href="https://github.com/FreddyMSchubert/MMUCraft/issues/433#issuecomment-7203955517">MMUCraft#433</a>: <i>“Mistletoe decoblock!”</i></li>
-<li>⚠️ <b>3 days ago</b>: Opened issue <a href="https://github.com/FreddyMSchubert/MMUCraft/issues/438">MMUCraft#438</a>: <i>“Magic Book of Wisdom – every time you open it you …”</i></li>
 <!-- ACTIVITY:END -->
 </ol>
 </div>
