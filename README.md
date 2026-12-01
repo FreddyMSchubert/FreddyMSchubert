@@ -40,18 +40,18 @@
 <div align="left">
 <ol>
 <!-- ACTIVITY:START -->
-<li>⚠️ <b>Yesterday</b>: Opened issue <a href="https://github.com/FreddyMSchubert/MMUCraft/issues/440">MMUCraft#440</a>: <i>“ender chest should not be in the claims category o…”</i></li>
-<li>💬 <b>Yesterday</b>: Commented on issue <a href="https://github.com/FreddyMSchubert/MMUCraft/issues/432#issuecomment-7255328647">MMUCraft#432</a>: <i>“Still a tad broken, speed stays high after fully s…”</i></li>
-<li>💬 <b>Yesterday</b>: Commented on issue <a href="https://github.com/FreddyMSchubert/MMUCraft/issues/434#issuecomment-7255322533">MMUCraft#434</a>: <i>“Cool just needs textures now”</i></li>
-<li>✅ <b>2 days ago</b>: Closed issue <a href="https://github.com/FreddyMSchubert/MMUCraft/issues/437">MMUCraft#437</a>: <i>“christmas wreath – with increasing amounts of cand…”</i></li>
-<li>💬 <b>2 days ago</b>: Commented on issue <a href="https://github.com/FreddyMSchubert/MMUCraft/issues/437#issuecomment-7242801672">MMUCraft#437</a>: <i>“nvm, already enough to do not worth it”</i></li>
-<li>✅ <b>2 days ago</b>: Closed issue <a href="https://github.com/FreddyMSchubert/MMUCraft/issues/366">MMUCraft#366</a>: <i>“wings charm – 1 level, takes elytra and 1000 dablo…”</i></li>
-<li>✅ <b>2 days ago</b>: Closed issue <a href="https://github.com/FreddyMSchubert/MMUCraft/issues/431">MMUCraft#431</a>: <i>“advent banhammer”</i></li>
-<li>✅ <b>2 days ago</b>: Closed issue <a href="https://github.com/FreddyMSchubert/MMUCraft/issues/438">MMUCraft#438</a>: <i>“Magic Book of Wisdom – every time you open it you …”</i></li>
-<li>💬 <b>2 days ago</b>: Commented on issue <a href="https://github.com/FreddyMSchubert/MMUCraft/issues/434#issuecomment-7241537763">MMUCraft#434</a>: <i>“Works now! Improvements to do:  - Reloading is ann…”</i></li>
-<li>💬 <b>3 days ago</b>: Commented on issue <a href="https://github.com/FreddyMSchubert/MMUCraft/issues/242#issuecomment-7218025055">MMUCraft#242</a>: <i>“Oh and this should probably have a knowledge book …”</i></li>
-<li>✅ <b>4 days ago</b>: Closed issue <a href="https://github.com/FreddyMSchubert/MMUCraft/issues/243">MMUCraft#243</a>: <i>“Gifting service – Which we can reuse for christmas…”</i></li>
-<li>💬 <b>4 days ago</b>: Commented on issue <a href="https://github.com/FreddyMSchubert/MMUCraft/issues/243#issuecomment-7204398176">MMUCraft#243</a>: <i>“i think its finally done, really neat”</i></li>
+<li>⚠️ <b>Today</b>: Opened issue <a href="https://github.com/FreddyMSchubert/MMUCraft/issues/442">MMUCraft#442</a>: <i>“warning msg when breaking loot shulkers – and you …”</i></li>
+<li>🌕 <b>Yesterday</b>: Merged PR <a href="undefined">MMUCraft#441</a></li>
+<li>🚀 <b>Yesterday</b>: Opened PR <a href="undefined">MMUCraft#441</a></li>
+<li>⚠️ <b>2 days ago</b>: Opened issue <a href="https://github.com/FreddyMSchubert/MMUCraft/issues/440">MMUCraft#440</a>: <i>“ender chest should not be in the claims category o…”</i></li>
+<li>💬 <b>2 days ago</b>: Commented on issue <a href="https://github.com/FreddyMSchubert/MMUCraft/issues/432#issuecomment-7255328647">MMUCraft#432</a>: <i>“Still a tad broken, speed stays high after fully s…”</i></li>
+<li>💬 <b>2 days ago</b>: Commented on issue <a href="https://github.com/FreddyMSchubert/MMUCraft/issues/434#issuecomment-7255322533">MMUCraft#434</a>: <i>“Cool just needs textures now”</i></li>
+<li>✅ <b>3 days ago</b>: Closed issue <a href="https://github.com/FreddyMSchubert/MMUCraft/issues/437">MMUCraft#437</a>: <i>“christmas wreath – with increasing amounts of cand…”</i></li>
+<li>💬 <b>3 days ago</b>: Commented on issue <a href="https://github.com/FreddyMSchubert/MMUCraft/issues/437#issuecomment-7242801672">MMUCraft#437</a>: <i>“nvm, already enough to do not worth it”</i></li>
+<li>✅ <b>3 days ago</b>: Closed issue <a href="https://github.com/FreddyMSchubert/MMUCraft/issues/366">MMUCraft#366</a>: <i>“wings charm – 1 level, takes elytra and 1000 dablo…”</i></li>
+<li>✅ <b>3 days ago</b>: Closed issue <a href="https://github.com/FreddyMSchubert/MMUCraft/issues/431">MMUCraft#431</a>: <i>“advent banhammer”</i></li>
+<li>✅ <b>3 days ago</b>: Closed issue <a href="https://github.com/FreddyMSchubert/MMUCraft/issues/438">MMUCraft#438</a>: <i>“Magic Book of Wisdom – every time you open it you …”</i></li>
+<li>💬 <b>3 days ago</b>: Commented on issue <a href="https://github.com/FreddyMSchubert/MMUCraft/issues/434#issuecomment-7241537763">MMUCraft#434</a>: <i>“Works now! Improvements to do:  - Reloading is ann…”</i></li>
 <!-- ACTIVITY:END -->
 </ol>
 </div>
