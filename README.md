@@ -21,6 +21,8 @@
 
 <!-- PINS:START -->
 <!-- PIN repo="FreddyMSchubert/MMUCraft" title="MMUCraft" -->
+<!-- PIN repo="FreddyMSchubert/SpendStop" title="SpendStop" -->
+<!-- PIN repo="FreddyMSchubert/AdventOfCode" title="Advent of Code" -->
 <!-- PIN repo="42core-team/monorepo" title="Core Game (Monorepo)" -->
 <!-- PINS:END -->
 
