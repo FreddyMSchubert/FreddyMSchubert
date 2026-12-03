@@ -23,5 +23,15 @@
     "sha": "7a03ae25d7aad7d8f157d3710a12888001ce806c",
     "title": "MMUCraft",
     "file": "profile/pins/FreddyMSchubert__MMUCraft.svg"
+  },
+  "FreddyMSchubert/SpendStop": {
+    "sha": "5b33636bdcbd4f8853f95efda5f16c70fb037b88",
+    "title": "SpendStop",
+    "file": "profile/pins/FreddyMSchubert__SpendStop.svg"
+  },
+  "FreddyMSchubert/AdventOfCode": {
+    "sha": "4c08f76a2209a50ec9437fd5550b88793c31b62e",
+    "title": "Advent of Code",
+    "file": "profile/pins/FreddyMSchubert__AdventOfCode.svg"
   }
 }
