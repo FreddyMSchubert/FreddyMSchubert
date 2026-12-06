@@ -48,18 +48,18 @@
 <div align="left">
 <ol>
 <!-- ACTIVITY:START -->
-<li>🌕 <b>Yesterday</b>: Merged PR <a href="undefined">MMUCraft#446</a></li>
-<li>🚀 <b>Yesterday</b>: Opened PR <a href="undefined">MMUCraft#446</a></li>
-<li>✅ <b>4 days ago</b>: Closed issue <a href="https://github.com/FreddyMSchubert/MMUCraft/issues/440">MMUCraft#440</a>: <i>“ender chest should not be in the claims category o…”</i></li>
-<li>✅ <b>4 days ago</b>: Closed issue <a href="https://github.com/FreddyMSchubert/MMUCraft/issues/442">MMUCraft#442</a>: <i>“warning msg when breaking loot shulkers – and you …”</i></li>
-<li>✅ <b>4 days ago</b>: Closed issue <a href="https://github.com/FreddyMSchubert/MMUCraft/issues/443">MMUCraft#443</a>: <i>“enderite block cant be uncrafted”</i></li>
-<li>✅ <b>4 days ago</b>: Closed issue <a href="https://github.com/FreddyMSchubert/MMUCraft/issues/444">MMUCraft#444</a>: <i>“being big boss gives too much money”</i></li>
-<li>⚠️ <b>4 days ago</b>: Opened issue <a href="https://github.com/FreddyMSchubert/MMUCraft/issues/444">MMUCraft#444</a>: <i>“being big boss gives too much money”</i></li>
-<li>⚠️ <b>4 days ago</b>: Opened issue <a href="https://github.com/FreddyMSchubert/MMUCraft/issues/443">MMUCraft#443</a>: <i>“enderite block cant be uncrafted”</i></li>
-<li>💬 <b>4 days ago</b>: Commented on issue <a href="https://github.com/42core-team/monorepo/pull/263#issuecomment-7309056834">42core-team/monorepo#263</a>: <i>“Ah alright, the map generation actually used to gu…”</i></li>
-<li>💬 <b>4 days ago</b>: Commented on issue <a href="https://github.com/42core-team/monorepo/pull/263#issuecomment-7305702884">42core-team/monorepo#263</a>: <i>“Thanks for the PR, I'm not entirely sure why we ne…”</i></li>
-<li>⚠️ <b>4 days ago</b>: Opened issue <a href="https://github.com/FreddyMSchubert/MMUCraft/issues/442">MMUCraft#442</a>: <i>“warning msg when breaking loot shulkers – and you …”</i></li>
-<li>🌕 <b>5 days ago</b>: Merged PR <a href="undefined">MMUCraft#441</a></li>
+<li>🌕 <b>2 days ago</b>: Merged PR <a href="undefined">MMUCraft#446</a></li>
+<li>🚀 <b>2 days ago</b>: Opened PR <a href="undefined">MMUCraft#446</a></li>
+<li>✅ <b>5 days ago</b>: Closed issue <a href="https://github.com/FreddyMSchubert/MMUCraft/issues/440">MMUCraft#440</a>: <i>“ender chest should not be in the claims category o…”</i></li>
+<li>✅ <b>5 days ago</b>: Closed issue <a href="https://github.com/FreddyMSchubert/MMUCraft/issues/442">MMUCraft#442</a>: <i>“warning msg when breaking loot shulkers – and you …”</i></li>
+<li>✅ <b>5 days ago</b>: Closed issue <a href="https://github.com/FreddyMSchubert/MMUCraft/issues/443">MMUCraft#443</a>: <i>“enderite block cant be uncrafted”</i></li>
+<li>✅ <b>5 days ago</b>: Closed issue <a href="https://github.com/FreddyMSchubert/MMUCraft/issues/444">MMUCraft#444</a>: <i>“being big boss gives too much money”</i></li>
+<li>⚠️ <b>5 days ago</b>: Opened issue <a href="https://github.com/FreddyMSchubert/MMUCraft/issues/444">MMUCraft#444</a>: <i>“being big boss gives too much money”</i></li>
+<li>⚠️ <b>5 days ago</b>: Opened issue <a href="https://github.com/FreddyMSchubert/MMUCraft/issues/443">MMUCraft#443</a>: <i>“enderite block cant be uncrafted”</i></li>
+<li>💬 <b>5 days ago</b>: Commented on issue <a href="https://github.com/42core-team/monorepo/pull/263#issuecomment-7309056834">42core-team/monorepo#263</a>: <i>“Ah alright, the map generation actually used to gu…”</i></li>
+<li>💬 <b>5 days ago</b>: Commented on issue <a href="https://github.com/42core-team/monorepo/pull/263#issuecomment-7305702884">42core-team/monorepo#263</a>: <i>“Thanks for the PR, I'm not entirely sure why we ne…”</i></li>
+<li>⚠️ <b>5 days ago</b>: Opened issue <a href="https://github.com/FreddyMSchubert/MMUCraft/issues/442">MMUCraft#442</a>: <i>“warning msg when breaking loot shulkers – and you …”</i></li>
+<li>🌕 <b>6 days ago</b>: Merged PR <a href="undefined">MMUCraft#441</a></li>
 <!-- ACTIVITY:END -->
 </ol>
 </div>
