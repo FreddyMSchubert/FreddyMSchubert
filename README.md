@@ -7,9 +7,9 @@
 	<h4>Right now I am primarily focused on getting my CompSci bachelor at MMU Manchester. 🚀</h4>
 	<em><p>Have you heard about <a href="https://coregame.sh/" target="_blank">CORE GAME</a>?</p></em>
 	<!-- JOKE:START -->
-<em>Daily random joke: </em><strong>Q:</strong> What was Grace Hopper's favorite car?
+<em>Daily random joke: </em><strong>Q:</strong> What do NASA programmers do on the weekends?
 
-<strong>A:</strong> VW Bug
+<strong>A:</strong> They hit the space bar
 <!-- JOKE:END -->
 </div>
 
