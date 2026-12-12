@@ -1,6 +1,6 @@
 {
   "42core-team/monorepo": {
-    "sha": "c3aba67455599d4d9b9c0ac6b962a235f5d5e329",
+    "sha": "438093f9d21c9067d6e204aacff5506e4bca1f75",
     "title": "Core Game (Monorepo)",
     "file": "profile/pins/42core-team__monorepo.svg"
   },
@@ -20,7 +20,7 @@
     "file": "profile/pins/FreddyMSchubert__MMU_MCSoc_MMUCraft.svg"
   },
   "FreddyMSchubert/MMUCraft": {
-    "sha": "137f3c41a293190292eeb1b46f14f5090e8a27df",
+    "sha": "16dcf4c8b18d786aaa9a95bc86907b7f350c29eb",
     "title": "MMUCraft",
     "file": "profile/pins/FreddyMSchubert__MMUCraft.svg"
   },

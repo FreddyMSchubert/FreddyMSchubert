@@ -38,7 +38,7 @@
 		<img align="center" src="https://raw.githubusercontent.com/FreddyMSchubert/FreddyMSchubert/main/profile/pins/FreddyMSchubert__AdventOfCode.svg?v=27b8582386df" alt="Advent of Code (FreddyMSchubert/AdventOfCode)" />
 	</a>
 	<a href="https://github.com/42core-team/monorepo" target="_blank">
-		<img align="center" src="https://raw.githubusercontent.com/FreddyMSchubert/FreddyMSchubert/main/profile/pins/42core-team__monorepo.svg?v=a905f2c05351" alt="Core Game (Monorepo) (42core-team/monorepo)" />
+		<img align="center" src="https://raw.githubusercontent.com/FreddyMSchubert/FreddyMSchubert/main/profile/pins/42core-team__monorepo.svg?v=26922e8f0501" alt="Core Game (Monorepo) (42core-team/monorepo)" />
 	</a>
 </div>
 <!-- PINS:RENDERED:END -->
