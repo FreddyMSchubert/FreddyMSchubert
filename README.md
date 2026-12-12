@@ -46,11 +46,11 @@
 <div align="left">
 <ol>
 <!-- ACTIVITY:START -->
-<li>✅ <b>5 days ago</b>: Closed issue <a href="https://github.com/FreddyMSchubert/MMUCraft/issues/433">MMUCraft#433</a>: <i>“christmas cosmetics – santa hat, reindeer mask, wh…”</i></li>
-<li>✅ <b>5 days ago</b>: Closed issue <a href="https://github.com/FreddyMSchubert/MMUCraft/issues/435">MMUCraft#435</a>: <i>“new foods – @oderzo1 textures for:   - mince pies …”</i></li>
-<li>✅ <b>5 days ago</b>: Closed issue <a href="https://github.com/FreddyMSchubert/MMUCraft/issues/434">MMUCraft#434</a>: <i>“snowball machine gun – freddy, make it actually wo…”</i></li>
-<li>🌕 <b>7 days ago</b>: Merged PR <a href="undefined">MMUCraft#446</a></li>
-<li>🚀 <b>7 days ago</b>: Opened PR <a href="undefined">MMUCraft#446</a></li>
+<li>✅ <b>6 days ago</b>: Closed issue <a href="https://github.com/FreddyMSchubert/MMUCraft/issues/433">MMUCraft#433</a>: <i>“christmas cosmetics – santa hat, reindeer mask, wh…”</i></li>
+<li>✅ <b>6 days ago</b>: Closed issue <a href="https://github.com/FreddyMSchubert/MMUCraft/issues/435">MMUCraft#435</a>: <i>“new foods – @oderzo1 textures for:   - mince pies …”</i></li>
+<li>✅ <b>6 days ago</b>: Closed issue <a href="https://github.com/FreddyMSchubert/MMUCraft/issues/434">MMUCraft#434</a>: <i>“snowball machine gun – freddy, make it actually wo…”</i></li>
+<li>🌕 <b>04.12.2026</b>: Merged PR <a href="undefined">MMUCraft#446</a></li>
+<li>🚀 <b>04.12.2026</b>: Opened PR <a href="undefined">MMUCraft#446</a></li>
 <li>✅ <b>01.12.2026</b>: Closed issue <a href="https://github.com/FreddyMSchubert/MMUCraft/issues/440">MMUCraft#440</a>: <i>“ender chest should not be in the claims category o…”</i></li>
 <li>✅ <b>01.12.2026</b>: Closed issue <a href="https://github.com/FreddyMSchubert/MMUCraft/issues/442">MMUCraft#442</a>: <i>“warning msg when breaking loot shulkers – and you …”</i></li>
 <li>✅ <b>01.12.2026</b>: Closed issue <a href="https://github.com/FreddyMSchubert/MMUCraft/issues/443">MMUCraft#443</a>: <i>“enderite block cant be uncrafted”</i></li>
