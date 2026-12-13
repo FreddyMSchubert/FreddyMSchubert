@@ -7,9 +7,7 @@
 	<h4>Right now I am primarily focused on getting my CompSci bachelor at MMU Manchester. 🚀</h4>
 	<em><p>Have you heard about <a href="https://coregame.sh/" target="_blank">CORE GAME</a>?</p></em>
 	<!-- JOKE:START -->
-<em>Daily random joke: </em><strong>Q:</strong> Why do developers mixup Terminals and Polygraphs?
-
-<strong>A:</strong> Because they both can see a lie (CLI)
+<em>Daily random joke: </em>If the box says: "This software requires Windows XP or better". Does that mean it will run on Linux?
 <!-- JOKE:END -->
 </div>
 
