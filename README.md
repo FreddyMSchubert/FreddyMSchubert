@@ -7,9 +7,9 @@
 	<h4>Right now I am primarily focused on getting my CompSci bachelor at MMU Manchester. 🚀</h4>
 	<em><p>Have you heard about <a href="https://coregame.sh/" target="_blank">CORE GAME</a>?</p></em>
 	<!-- JOKE:START -->
-<em>Daily random joke: </em><strong>Q:</strong> Why can't you use 'Soup' as your password?
+<em>Daily random joke: </em><strong>Q:</strong> How do programming pirates pass method parameters?
 
-<strong>A:</strong> Because it isn't <code>stroganoff</code>
+<strong>A:</strong> Varrrrarrrgs.
 <!-- JOKE:END -->
 </div>
 
