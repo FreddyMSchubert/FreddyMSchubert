@@ -46,6 +46,7 @@
 <div align="left">
 <ol>
 <!-- ACTIVITY:START -->
+<li>✅ <b>Today</b>: Closed issue <a href="https://github.com/FreddyMSchubert/frederickschubert.de/issues/2">frederickschubert.de#2</a>: <i>“wordle doesn't scroll down – other commands scroll…”</i></li>
 <li>⚠️ <b>Today</b>: Opened issue <a href="https://github.com/FreddyMSchubert/frederickschubert.de/issues/2">frederickschubert.de#2</a>: <i>“wordle doesn't scroll down – other commands scroll…”</i></li>
 <li>⚠️ <b>Today</b>: Opened issue <a href="https://github.com/FreddyMSchubert/frederickschubert.de/issues/1">frederickschubert.de#1</a>: <i>“cant type ~”</i></li>
 <li>🌕 <b>12.12.2026</b>: Merged PR <a href="undefined">MMUCraft#449</a></li>
@@ -57,7 +58,6 @@
 <li>✅ <b>12.12.2026</b>: Closed issue <a href="https://github.com/FreddyMSchubert/MMUCraft/issues/401">MMUCraft#401</a>: <i>“recipes for missing decoblocks – e.g. computer isn…”</i></li>
 <li>✅ <b>12.12.2026</b>: Closed issue <a href="https://github.com/FreddyMSchubert/MMUCraft/issues/365">MMUCraft#365</a>: <i>“powder snow charm – charm so you dont sink into po…”</i></li>
 <li>✅ <b>12.12.2026</b>: Closed issue <a href="https://github.com/FreddyMSchubert/MMUCraft/issues/390">MMUCraft#390</a>: <i>“DUCKS”</i></li>
-<li>✅ <b>12.12.2026</b>: Closed issue <a href="https://github.com/FreddyMSchubert/MMUCraft/issues/439">MMUCraft#439</a>: <i>“Pym Discs – 2 items you either throw or right clic…”</i></li>
 <!-- ACTIVITY:END -->
 </ol>
 </div>
