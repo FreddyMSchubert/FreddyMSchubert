@@ -46,9 +46,9 @@
 <div align="left">
 <ol>
 <!-- ACTIVITY:START -->
-<li>✅ <b>Today</b>: Closed issue <a href="https://github.com/FreddyMSchubert/frederickschubert.de/issues/2">frederickschubert.de#2</a>: <i>“wordle doesn't scroll down – other commands scroll…”</i></li>
-<li>⚠️ <b>Today</b>: Opened issue <a href="https://github.com/FreddyMSchubert/frederickschubert.de/issues/2">frederickschubert.de#2</a>: <i>“wordle doesn't scroll down – other commands scroll…”</i></li>
-<li>⚠️ <b>Today</b>: Opened issue <a href="https://github.com/FreddyMSchubert/frederickschubert.de/issues/1">frederickschubert.de#1</a>: <i>“cant type ~”</i></li>
+<li>✅ <b>Yesterday</b>: Closed issue <a href="https://github.com/FreddyMSchubert/frederickschubert.de/issues/2">frederickschubert.de#2</a>: <i>“wordle doesn't scroll down – other commands scroll…”</i></li>
+<li>⚠️ <b>Yesterday</b>: Opened issue <a href="https://github.com/FreddyMSchubert/frederickschubert.de/issues/2">frederickschubert.de#2</a>: <i>“wordle doesn't scroll down – other commands scroll…”</i></li>
+<li>⚠️ <b>Yesterday</b>: Opened issue <a href="https://github.com/FreddyMSchubert/frederickschubert.de/issues/1">frederickschubert.de#1</a>: <i>“cant type ~”</i></li>
 <li>🌕 <b>12.12.2026</b>: Merged PR <a href="undefined">MMUCraft#449</a></li>
 <li>🚀 <b>12.12.2026</b>: Opened PR <a href="undefined">MMUCraft#449</a></li>
 <li>✅ <b>12.12.2026</b>: Closed issue <a href="https://github.com/FreddyMSchubert/MMUCraft/issues/432">MMUCraft#432</a>: <i>“Sleigh – Retextured boat with speed boost on snow,…”</i></li>
